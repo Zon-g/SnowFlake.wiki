@@ -1,5 +1,5 @@
 # Description
-**SnowFlake** is a maven-based plugin for spring application, which implements the **snowflake algorithm** proposed by Twitter. It has been proven that **snowflake algorithm** can generate global unique id in a application. Author, in other word, I try to write this plugin in spring-boot-starter manner, following the tradition _convention over configuration_.
+**SnowFlake** is a maven-based plugin for spring application, which implements the **snowflake algorithm** proposed by Twitter. It has been proven that **snowflake algorithm** can generate global unique id in a application. Author, in other word, I try to write this plugin in spring-boot-starter manner, following the tradition **_convention over configuration_**.
 
 # Parameters
 Here are all parametes of this plugin.
@@ -13,8 +13,8 @@ Here are all parametes of this plugin.
 
 **Caution**:
 
-1. the value of _worker-id-bits_ plus the value of _data-center-id-bits_ equals 10.
-2. _worker-id_ should not exceed the maximum value limited by _worker-id-bits_. For example, if the _worker-id-bits_ is 5, then the maximum value of _worker-id_ is 31. So the same is the _data-center-id_.
+1. the value of **_worker-id-bits_** plus the value of **_data-center-id-bits_** equals 10.
+2. **_worker-id_** should not exceed the maximum value limited by **_worker-id-bits_**. For example, if the **_worker-id-bits_** is 5, then the maximum value of **_worker-id_** is 31. So the same is the **_data-center-id_**.
 3. As you can see, all parameters have default values, so this plugin can be used without any configuration for parameters.
 
 # Version
