@@ -22,7 +22,7 @@ Here are all parametes of this plugin.
 Version of **SnowFlake-spring-boot-starter:1.0.0** is published on Nov 8, 2020. This is the first version and this plugin seems so simple...And it will be updated in the future, hopefully.
 
 # Instruction
-1. You should import this _starter_ in the pom.xml in your application like
+1. You should import this starter in the **_pom.xml_** in your application like
 ```
 <dependency>
     <groupId>com.github.zon-g</groupId>
