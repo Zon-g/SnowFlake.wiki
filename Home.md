@@ -42,7 +42,7 @@ Version of **SnowFlake-spring-boot-starter:1.0.0** is published on Nov 8, 2020. 
 <dependency>
     <groupId>com.github.zon-g</groupId>
     <artifactId>SnowFlake-spring-boot-starter</artifactId>
-    <version>2.0.0</version>
+    <version>2.0.1</version>
 </dependency>
 ```
 2. If you want to have some configurations for your own, just configure this starter as you wish in **application.yml/application.yaml/application.properties**; otherwise, you can skip step **2**.
