@@ -4,7 +4,7 @@
 In **SnowFlake**, there are three kinds of implementations of interface **Generator**, like **DefaultGenerator**, **CachedGenerator** and **AtomicGenerator**.
 * **DefaultGenerator** is implemented by using explicit Lock like **StampLock**, a basic supported one.
 * **CachedGenerator** adopts **ConcurrentLinkedQueue** as the cache container to maintain identities generated in batches.
-* **AtomicGenerator** is the most efficient implementation as this kind of generator adpots **AtomicLong** to generate a global unique identity. In other words, this is a **Lock Free** implementation of **Generator**.
+* **AtomicGenerator** is the most efficient implementation as this kind of generator adpots **AtomicLong** to generate a global unique identity in version **V2.0.0**. In other words, this is a **Lock Free** implementation of **Generator**. Neverthless, in version **V2.0.1**, **AtomicStampedReference** is used to generate a unique identity.
 
 ***
 # Parameters
@@ -27,6 +27,8 @@ Here are all parametes of this plugin.
 3. As you can see, all parameters have default values, so this plugin can be used without any configuration for parameters.
 
 # Version
+## V2.0.1
+Version of **SnowFlake-spring-boot-starter:2.0.1** change the implementation of **AtomicGenerator** from **AtomicLong** to **AtomicStampedReference**.
 ## V2.0.0
 Version of **SnowFlake-spring-boot-starter:2.0.0** add **CachedGenerator** and **AtomicGenerator**.
 ## V1.0.1
